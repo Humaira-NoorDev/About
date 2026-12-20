@@ -31,7 +31,7 @@ I am a passionate **Computer Science student (BSCS)** and a **Frontend Developer
 
 ### 📫 Connect With Me
 
-*   💼 **LinkedIn:** [Insert Link]
+*   💼 **LinkedIn:** https://www.linkedin.com/in/humaira-noor-4351a7418/
 *   🌐 **Portfolio:** https://personal-porttfolio-peach.vercel.app
 *   📩 **Email:** humairanoor.dev@gmail.com
 
